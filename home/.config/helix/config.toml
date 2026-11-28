@@ -36,3 +36,7 @@ right = ["diagnostics", "selections", "position", "file-encoding", "file-line-en
 
 [editor.lsp]
 display-messages = true
+
+[keys.normal]
+# Run the current leetcode problem via ./run (needs hx started from repo root)
+F5 = ":sh ./run %sh{basename %{buffer_name} .cpp} 2>&1 || true"
