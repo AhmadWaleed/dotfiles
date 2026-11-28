@@ -38,5 +38,9 @@ right = ["diagnostics", "selections", "position", "file-encoding", "file-line-en
 display-messages = true
 
 [keys.normal]
-# Run the current leetcode problem via ./run (needs hx started from repo root)
-F5 = ":sh ./run %sh{basename %{buffer_name} .cpp} 2>&1 || true"
+# Run the saved leetcode problem via ./run and show output in a buffer
+# (needs hx started from repo root; save first; `ga` jumps back to the code)
+F5 = [
+  ":open %sh{./run $(basename %{buffer_name} .cpp) > /tmp/lc-output.txt 2>&1; echo /tmp/lc-output.txt}",
+  ":reload",
+]
