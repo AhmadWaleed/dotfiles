@@ -44,3 +44,13 @@ F5 = [
   ":open %sh{./run $(basename %{buffer_name} .cpp) > /tmp/lc-output.txt 2>&1; echo /tmp/lc-output.txt}",
   ":reload",
 ]
+# Same for ./analyse (C++ review; rating + hints once all cases pass).
+# Takes ~30s and Helix waits for it before opening the report.
+F6 = [
+  ":open %sh{./analyse $(basename %{buffer_name} .cpp) > /tmp/lc-analyse.txt 2>&1; echo /tmp/lc-analyse.txt}",
+  ":reload",
+]
+# Open the saved markdown file in MarkText (flatpak) for a rendered preview.
+# setsid -f detaches it so Helix doesn't wait; sed expands a leading ~ in
+# buffer_name and realpath makes it absolute for the sandboxed app
+F7 = ":sh setsid -f flatpak run com.github.marktext.marktext \"$(realpath \"$(echo '%{buffer_name}' | sed \"s|^~|$HOME|\")\")\" >/dev/null 2>&1"
