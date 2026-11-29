@@ -28,6 +28,10 @@ source "$HOME/.local/share/zsh-z/zsh-z.plugin.zsh"
 
 autoload -Uz compinit && compinit
 
+# Oh My Zsh git aliases (gst, ggpush, ...) without the framework; after compinit for compdef.
+source "$HOME/.local/share/ohmyzsh/lib/git.zsh"
+source "$HOME/.local/share/ohmyzsh/plugins/git/git.plugin.zsh"
+
 yolo() {
     case "$1" in
         codex)

@@ -107,6 +107,16 @@ else
     git clone --depth 1 https://github.com/agkozak/zsh-z.git "$ZSH_Z_DIR"
 fi
 
+step "Installing Oh My Zsh git plugin"
+# Sparse clone: only lib/ (git_current_branch etc.) and plugins/git are used.
+OMZ_DIR="$HOME/.local/share/ohmyzsh"
+if [[ -d "$OMZ_DIR/.git" ]]; then
+    git -C "$OMZ_DIR" pull --ff-only
+else
+    git clone --depth 1 --filter=blob:none --sparse https://github.com/ohmyzsh/ohmyzsh.git "$OMZ_DIR"
+    git -C "$OMZ_DIR" sparse-checkout set lib plugins/git
+fi
+
 step "Installing fvm"
 # Flutter SDKs are per-project (.fvmrc), fetched on demand by fvm.
 if [[ -x "$HOME/fvm/bin/fvm" ]]; then

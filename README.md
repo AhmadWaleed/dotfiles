@@ -54,7 +54,7 @@ wherever the tool exists on both.
 `os/<os>/home/` to the same relative path under `$HOME`, runs
 `os/<os>/bootstrap.sh` for OS packages and settings, then installs the tools
 shared by both (Codex, opencode, llama, Claude Code, GitHub SSH/auth, zsh-z,
-fvm, Android SDK). Editing a file here edits your live config too - no
+Oh My Zsh git plugin, fvm, Android SDK). Editing a file here edits your live config too - no
 separate "apply" step for dotfile changes, only `bootstrap.sh` needs
 re-running when packages or system settings change.
 
