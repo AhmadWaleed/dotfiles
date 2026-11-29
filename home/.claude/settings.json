@@ -3,7 +3,8 @@
   "enabledPlugins": {
     "skill-creator@claude-plugins-official": true,
     "humanlayer@jeffh-claude-plugins": true,
-    "cc-skills-golang@samber": true
+    "cc-skills-golang@samber": true,
+    "clangd-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -22,6 +23,12 @@
       "source": {
         "source": "github",
         "repo": "samber/cc"
+      }
+    },
+    "cli-anything": {
+      "source": {
+        "source": "github",
+        "repo": "HKUDS/CLI-Anything"
       }
     }
   },
