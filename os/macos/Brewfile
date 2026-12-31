@@ -5,6 +5,7 @@
 brew "gh"
 brew "helix"
 brew "node"
+brew "jq" # used by ~/.claude/statusline.sh
 brew "glow"
 brew "fastfetch"
 brew "zsh-autosuggestions"

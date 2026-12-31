@@ -22,5 +22,6 @@ libasan
 libubsan
 java-25-openjdk-devel
 fastfetch
+jq
 podman-docker
 podman-compose
