@@ -18,7 +18,8 @@ wherever the tool exists on both.
 │   ├── .zshrc              # sources ~/.config/zsh/os.zsh first
 │   ├── .claude/
 │   │   ├── CLAUDE.md       # global Claude Code instructions; ~/AGENTS.md links here
-│   │   └── settings.json   # global Claude Code settings (theme, TUI mode, ...)
+│   │   ├── settings.json   # global Claude Code settings (theme, TUI mode, ...)
+│   │   └── statusline.sh   # status line: subscription limits left, context, cost
 │   ├── .config/
 │   │   ├── helix/          # config.toml, languages.toml
 │   │   ├── ghostty/        # config.ghostty includes os.ghostty, see its README
